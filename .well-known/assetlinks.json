@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.davidmarpar13_svg.twa",
+        "sha256_cert_fingerprints": ["8F:1F:6F:5B:60:EA:65:73:8A:38:91:D3:FB:65:F3:FB:30:BC:C7:90:E1:35:7A:9B:26:16:94:BF:FC:CF:7E:E0"]
+      }
+    }]
