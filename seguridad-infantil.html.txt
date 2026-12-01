@@ -102,7 +102,7 @@
 
     <h2>4. Punto de contacto para seguridad infantil</h2>
     <p>Si deseas informar de manera urgente sobre cualquier contenido o comportamiento que ponga en riesgo la seguridad de un menor en <strong>CHECKPOINT</strong>, contacta directamente con nuestro responsable de seguridad infantil:</p>
-    <p><strong>Correo de seguridad infantil:</strong> <a href="mailto:tu-correo@ejemplo.com?subject=Urgente%20-%20Seguridad%20Infantil%20CHECKPOINT">tu-correo@ejemplo.com</a></p>
+    <p><strong>Correo de seguridad infantil:</strong> <a href="mailto:checkpoint.13.app@gmail.com?subject=Urgente%20-%20Seguridad%20Infantil%20CHECKPOINT">checkpoint.13.app@gmail.com</a></p>
 
     <nav class="nav-links">
       <a href="./privacidad.html">Política de Privacidad</a>
