@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estándares de Seguridad Infantil — CHECKPOINT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: #fcfaf7;
+      color: #1c1917;
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(28, 25, 23, 0.08);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 12px 34px rgba(28, 25, 23, 0.06);
+    }
+    .brand {
+      font-family: 'Cinzel', serif;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #e0578a;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.65rem;
+      margin: 0 0 8px;
+      color: #111827;
+    }
+    .updated {
+      font-size: 0.85rem;
+      color: #78716c;
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-size: 1.08rem;
+      margin: 26px 0 8px;
+      color: #111827;
+      border-bottom: 1px solid rgba(28, 25, 23, 0.08);
+      padding-bottom: 6px;
+    }
+    .alert-box {
+      background: #fff1f2;
+      border: 1px solid rgba(225, 29, 72, 0.22);
+      border-radius: 16px;
+      padding: 15px 18px;
+      color: #9f1239;
+      font-size: 0.93rem;
+      margin: 14px 0 20px;
+    }
+    p, li { font-size: 0.95rem; color: #374151; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    a { color: #e0578a; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav-links {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(28, 25, 23, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="brand">CHECKPOINT</div>
+    <h1>Estándares de Seguridad Infantil</h1>
+    <p class="updated">Aplicación: CHECKPOINT · Última actualización: 1 de diciembre de 2026</p>
+
+    <div class="alert-box">
+      <strong>Tolerancia cero frente a CSAE y CSAM:</strong> CHECKPOINT prohíbe estrictamente cualquier forma de abuso sexual infantil, explotación sexual infantil (CSAE), captación de menores (grooming) o material de abuso sexual infantil (CSAM).
+    </div>
+
+    <h2>1. Público objetivo y restricción de edad</h2>
+    <p><strong>CHECKPOINT</strong> es una comunidad social de videojuegos diseñada para usuarios mayores de 13 años (o mayores de 16 años en regiones donde la legislación aplicable así lo requiera). No está dirigida al público infantil.</p>
+
+    <h2>2. Medidas de prevención y herramientas dentro de la app</h2>
+    <ul>
+      <li><strong>Reporte directo en la aplicación:</strong> cualquier usuario puede denunciar perfiles, reseñas, listas, temas de comunidad y comentarios mediante el menú de opciones (tres puntos), incluyendo una categoría específica para <em>"Seguridad infantil o contenido ilegal"</em>.</li>
+      <li><strong>Bloqueo inmediato de usuarios:</strong> los usuarios pueden bloquear cuentas para ocultar de inmediato todas sus publicaciones, reseñas y comentarios.</li>
+      <li><strong>Filtrado preventivo de imágenes:</strong> las imágenes seleccionadas para avatares, banners, listas o temas se analizan antes de su publicación para bloquear contenido sexual o explícito.</li>
+      <li><strong>Moderación y suspensión permanente:</strong> todo contenido reportado se revisa con prioridad. Ante cualquier indicio de CSAE/CSAM, eliminamos el contenido de forma inmediata y suspendemos permanentemente la cuenta implicada.</li>
+    </ul>
+
+    <h2>3. Cumplimiento legal y notificación a autoridades</h2>
+    <p>Cumplimos estrictamente con todas las leyes nacionales e internacionales vigentes en materia de protección de menores. Ante cualquier detección confirmada de material o conducta de explotación o abuso sexual infantil, preservaremos las evidencias necesarias y notificaremos de inmediato a las autoridades competentes y organismos especializados (como el NCMEC y las fuerzas de seguridad correspondientes).</p>
+
+    <h2>4. Punto de contacto para seguridad infantil</h2>
+    <p>Si deseas informar de manera urgente sobre cualquier contenido o comportamiento que ponga en riesgo la seguridad de un menor en <strong>CHECKPOINT</strong>, contacta directamente con nuestro responsable de seguridad infantil:</p>
+    <p><strong>Correo de seguridad infantil:</strong> <a href="mailto:tu-correo@ejemplo.com?subject=Urgente%20-%20Seguridad%20Infantil%20CHECKPOINT">tu-correo@ejemplo.com</a></p>
+
+    <nav class="nav-links">
+      <a href="./privacidad.html">Política de Privacidad</a>
+      <a href="./eliminar-cuenta.html">Eliminar cuenta y datos</a>
+    </nav>
+  </main>
+</body>
+</html>

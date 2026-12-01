@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — CHECKPOINT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: #fcfaf7;
+      color: #1c1917;
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(28, 25, 23, 0.08);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 12px 34px rgba(28, 25, 23, 0.06);
+    }
+    .brand {
+      font-family: 'Cinzel', serif;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #e0578a;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.7rem;
+      margin: 0 0 8px;
+      color: #111827;
+    }
+    .updated {
+      font-size: 0.85rem;
+      color: #78716c;
+      margin: 0 0 26px;
+    }
+    h2 {
+      font-size: 1.08rem;
+      margin: 26px 0 8px;
+      color: #111827;
+      border-bottom: 1px solid rgba(28, 25, 23, 0.08);
+      padding-bottom: 6px;
+    }
+    p, li { font-size: 0.95rem; color: #374151; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    a { color: #e0578a; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav-links {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(28, 25, 23, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="brand">CHECKPOINT</div>
+    <h1>Política de Privacidad</h1>
+    <p class="updated">Última actualización: 1 de diciembre de 2026</p>
+
+    <p>Esta Política de Privacidad describe cómo la aplicación <strong>CHECKPOINT</strong> (desarrollada por David) recopila, utiliza y protege la información personal de sus usuarios al utilizar la aplicación móvil y la versión web.</p>
+
+    <h2>1. Datos que recopilamos</h2>
+    <ul>
+      <li><strong>Datos de cuenta:</strong> dirección de correo electrónico, nombre de usuario y credenciales gestionadas de forma segura mediante Firebase Authentication.</li>
+      <li><strong>Datos de perfil:</strong> fotografía de avatar, imagen de banner, biografía y preferencias dentro de la aplicación.</li>
+      <li><strong>Contenido generado por el usuario (UGC):</strong> colección de videojuegos, calificaciones, reseñas, listas personalizadas, temas de comunidad, comentarios, "Me gusta", seguidores e imágenes adjuntas subidas voluntariamente por el usuario.</li>
+      <li><strong>Progreso y actividad en la app:</strong> nivel de clase RPG, puntos de experiencia (XP), logros, misiones completadas y notificaciones internas.</li>
+      <li><strong>Datos de moderación y seguridad:</strong> reportes enviados sobre contenidos o cuentas, lista de usuarios bloqueados y registro de aceptación de los términos de servicio.</li>
+    </ul>
+
+    <h2>2. Finalidad del tratamiento</h2>
+    <p>Utilizamos los datos recopilados únicamente para:</p>
+    <ul>
+      <li>Crear, autenticar y mantener tu cuenta de usuario sincronizada entre dispositivos.</li>
+      <li>Mostrar tu perfil público, reseñas, listas y participación en comunidades de videojuegos.</li>
+      <li>Calcular estadísticas, niveles, logros y recomendaciones dentro de CHECKPOINT.</li>
+      <li>Prevenir abusos, moderar contenido inapropiado y aplicar bloqueos o denuncias de usuarios.</li>
+    </ul>
+    <p><strong>No vendemos</strong> tus datos personales a terceros ni los cedemos con fines comerciales ajenos al funcionamiento del servicio.</p>
+
+    <h2>3. Proveedores y servicios de terceros</h2>
+    <ul>
+      <li><strong>Google Firebase (Authentication, Cloud Firestore y Cloud Storage):</strong> infraestructura utilizada para el inicio de sesión, almacenamiento de datos y alojamiento de imágenes subidas por los usuarios.</li>
+      <li><strong>IGDB (Twitch Interactive, Inc.):</strong> utilizada para obtener información pública, fichas técnicas y portadas de videojuegos. No enviamos datos personales de los usuarios a IGDB.</li>
+    </ul>
+
+    <h2>4. Seguridad de los datos</h2>
+    <p>Toda la comunicación entre tu dispositivo y nuestros servidores se realiza cifrada en tránsito mediante protocolos HTTPS/TLS. El acceso a la base de datos está restringido mediante reglas de seguridad que impiden a terceros modificar o eliminar tu información privada.</p>
+
+    <h2>5. Conservación y eliminación de datos</h2>
+    <p>Conservamos tus datos mientras tu cuenta permanezca activa. Puedes eliminar tu cuenta y todos tus datos personales de forma directa desde los ajustes dentro de la aplicación o siguiendo las instrucciones de nuestra <a href="./eliminar-cuenta.html">página de eliminación de cuenta</a>.</p>
+
+    <h2>6. Edad mínima y seguridad infantil</h2>
+    <p>CHECKPOINT no está dirigida a menores de 13 años (o menores de 16 años donde la legislación local lo exija sin consentimiento parental). Si detectamos una cuenta creada por un menor sin autorización, procederemos a eliminarla. Consulta nuestros <a href="./seguridad-infantil.html">estándares de seguridad infantil</a> para más detalles.</p>
+
+    <h2>7. Derechos del usuario y contacto</h2>
+    <p>De acuerdo con la normativa aplicable (incluido el Reglamento General de Protección de Datos — RGPD en la Unión Europea), tienes derecho a acceder, rectificar, exportar o suprimir tus datos personales. Para cualquier consulta o solicitud, escríbenos a:</p>
+    <p><strong>Correo de contacto:</strong> <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a></p>
+
+    <nav class="nav-links">
+      <a href="./eliminar-cuenta.html">Eliminar cuenta y datos</a>
+      <a href="./seguridad-infantil.html">Estándares de seguridad infantil</a>
+    </nav>
+  </main>
+</body>
+</html>

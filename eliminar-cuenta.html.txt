@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eliminación de Cuenta y Datos — CHECKPOINT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: #fcfaf7;
+      color: #1c1917;
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(28, 25, 23, 0.08);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 12px 34px rgba(28, 25, 23, 0.06);
+    }
+    .brand {
+      font-family: 'Cinzel', serif;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #e0578a;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.65rem;
+      margin: 0 0 8px;
+      color: #111827;
+    }
+    .updated {
+      font-size: 0.85rem;
+      color: #78716c;
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-size: 1.08rem;
+      margin: 26px 0 8px;
+      color: #111827;
+      border-bottom: 1px solid rgba(28, 25, 23, 0.08);
+      padding-bottom: 6px;
+    }
+    .card-box {
+      background: #faf8f5;
+      border: 1px solid rgba(28, 25, 23, 0.08);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 14px 0;
+    }
+    .btn-mail {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 11px 20px;
+      background: #111827;
+      color: #ffffff !important;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none !important;
+    }
+    p, li { font-size: 0.95rem; color: #374151; }
+    ol, ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    a { color: #e0578a; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav-links {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(28, 25, 23, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="brand">CHECKPOINT</div>
+    <h1>Eliminación de Cuenta y Datos</h1>
+    <p class="updated">Aplicación: CHECKPOINT · Última actualización: 1 de diciembre de 2026</p>
+
+    <p>En <strong>CHECKPOINT</strong> puedes eliminar tu cuenta y todos los datos asociados en cualquier momento, ya sea directamente desde la aplicación o mediante una solicitud web si ya la has desinstalado.</p>
+
+    <h2>Opción 1: Eliminación inmediata desde la aplicación</h2>
+    <div class="card-box">
+      <ol>
+        <li>Abre <strong>CHECKPOINT</strong> e inicia sesión en tu cuenta.</li>
+        <li>Entra en tu <strong>Perfil</strong> (icono inferior derecho) y abre el menú de <strong>Ajustes</strong>.</li>
+        <li>Selecciona <strong>Eliminar cuenta</strong> y confirma tu contraseña por seguridad.</li>
+        <li>Tu cuenta y tus datos asociados se eliminarán de forma permanente e inmediata.</li>
+      </ol>
+    </div>
+
+    <h2>Opción 2: Solicitud de eliminación sin acceso a la app</h2>
+    <div class="card-box">
+      <p>Si ya desinstalaste la aplicación o no puedes iniciar sesión, envíanos un correo desde la misma dirección con la que te registraste indicando tu <strong>nombre de usuario</strong> y el asunto <em>"Solicitud de eliminación de cuenta - CHECKPOINT"</em>:</p>
+      <a class="btn-mail" href="mailto:tu-correo@ejemplo.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20CHECKPOINT&body=Hola%2C%20solicito%20la%20eliminaci%C3%B3n%20permanente%20de%20mi%20cuenta%20en%20CHECKPOINT.%0A%0ANombre%20de%20usuario%3A%20%0ACorreo%20registrado%3A%20">Solicitar eliminación por correo</a>
+      <p style="margin-top: 12px; font-size: 0.88rem; color: #57534e;">Correo directo: <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a></p>
+    </div>
+
+    <h2>¿Qué datos se eliminan?</h2>
+    <ul>
+      <li>Credenciales de inicio de sesión y correo electrónico (Firebase Authentication).</li>
+      <li>Perfil de usuario: nombre de usuario, biografía, avatar, banner y fondo de tarjeta de jugador.</li>
+      <li>Tu colección de videojuegos, calificaciones, reseñas, listas creadas y progreso RPG (nivel, XP, logros y misiones).</li>
+      <li>Tu lista de seguidores, usuarios seguidos y usuarios bloqueados.</li>
+    </ul>
+
+    <h2>¿Qué datos se conservan y durante cuánto tiempo?</h2>
+    <ul>
+      <li><strong>Plazo de borrado:</strong> las solicitudes desde la app se procesan al instante; las solicitudes enviadas por correo se completan en un plazo máximo de <strong>30 días naturales</strong>.</li>
+      <li><strong>Registros de seguridad y moderación:</strong> de forma excepcional, los reportes de abuso o registros mínimos necesarios para cumplir obligaciones legales o prevenir fraudes pueden conservarse anonimizados durante el plazo legalmente exigido.</li>
+    </ul>
+
+    <nav class="nav-links">
+      <a href="./privacidad.html">Política de Privacidad</a>
+      <a href="./seguridad-infantil.html">Estándares de seguridad infantil</a>
+    </nav>
+  </main>
+</body>
+</html>
