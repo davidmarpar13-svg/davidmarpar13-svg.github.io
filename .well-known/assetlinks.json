@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.davidmarpar13_svg.twa",
-        "sha256_cert_fingerprints": ["8F:1F:6F:5B:60:EA:65:73:8A:38:91:D3:FB:65:F3:FB:30:BC:C7:90:E1:35:7A:9B:26:16:94:BF:FC:CF:7E:E0"]
+        "sha256_cert_fingerprints": ["8C:7C:CA:96:F0:8E:C1:AA:A8:69:19:2B:CC:DE:0F:20:22:2C:F4:16:E3:8A:4A:3C:39:D1:4E:08:78:A1:E8:27"]
       }
     }]
