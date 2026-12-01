@@ -111,7 +111,7 @@
 
     <h2>7. Derechos del usuario y contacto</h2>
     <p>De acuerdo con la normativa aplicable (incluido el Reglamento General de Protección de Datos — RGPD en la Unión Europea), tienes derecho a acceder, rectificar, exportar o suprimir tus datos personales. Para cualquier consulta o solicitud, escríbenos a:</p>
-    <p><strong>Correo de contacto:</strong> <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a></p>
+    <p><strong>Correo de contacto:</strong> <a href="mailto:checkpoint.13.app@gmail.com">checkpoint.13.app@gmail.com</a></p>
 
     <nav class="nav-links">
       <a href="./eliminar-cuenta.html">Eliminar cuenta y datos</a>
