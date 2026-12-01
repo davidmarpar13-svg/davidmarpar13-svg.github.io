@@ -106,8 +106,8 @@
     <h2>Opción 2: Solicitud de eliminación sin acceso a la app</h2>
     <div class="card-box">
       <p>Si ya desinstalaste la aplicación o no puedes iniciar sesión, envíanos un correo desde la misma dirección con la que te registraste indicando tu <strong>nombre de usuario</strong> y el asunto <em>"Solicitud de eliminación de cuenta - CHECKPOINT"</em>:</p>
-      <a class="btn-mail" href="mailto:tu-correo@ejemplo.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20CHECKPOINT&body=Hola%2C%20solicito%20la%20eliminaci%C3%B3n%20permanente%20de%20mi%20cuenta%20en%20CHECKPOINT.%0A%0ANombre%20de%20usuario%3A%20%0ACorreo%20registrado%3A%20">Solicitar eliminación por correo</a>
-      <p style="margin-top: 12px; font-size: 0.88rem; color: #57534e;">Correo directo: <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a></p>
+      <a class="btn-mail" href="mailto:checkpoint.13.app@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20CHECKPOINT&body=Hola%2C%20solicito%20la%20eliminaci%C3%B3n%20permanente%20de%20mi%20cuenta%20en%20CHECKPOINT.%0A%0ANombre%20de%20usuario%3A%20%0ACorreo%20registrado%3A%20">Solicitar eliminación por correo</a>
+      <p style="margin-top: 12px; font-size: 0.88rem; color: #57534e;">Correo directo: <a href="mailto:checkpoint.13.app@gmail.com">checkpoint.13.app@gmail.com</a></p>
     </div>
 
     <h2>¿Qué datos se eliminan?</h2>
